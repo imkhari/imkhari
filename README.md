@@ -1,45 +1,23 @@
-### Hi, I'm **Tuan Khai** 👋 <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25px" />
+<h1 align="center">Hi, I'm Tuan Khai 👋</h1>
 
-🎓 **Software Engineering Student** | 💻 **Backend & Full-stack Enthusiast**
-I enjoy building practical systems, exploring new technologies, and continuously improving my problem-solving skills.
+<p align="center">
+  <strong>Software Engineering Student · Backend &amp; Full-Stack Development</strong>
+</p>
 
----
+<p align="center">
+  <a href="mailto:letuankhai.hk@gmail.com">Email me</a>
+</p>
 
-### 🚀 About Me
+I enjoy building practical applications and exploring how backend services and databases fit together. I'm currently learning Python, Spring Boot, and microservices, with a focus on system design.
 
-* 🔭 Interested in **Backend Development, System Design & Databases**
-* 💪 **2025 Goals**: Strengthen Python, system thinking, and real-world projects
-* 🌱 Currently learning: **Python, Spring Boot, Microservices**
-* ⭐ Hobbies: Reading, listening to music, walking, running, badminton
+## Tech Stack
 
----
+| Area | Technologies |
+| --- | --- |
+| Languages | Java · Python · SQL |
+| Backend | Spring Boot · Spring Security · JPA/Hibernate |
+| Frontend | React · HTML · CSS |
+| Databases | PostgreSQL · MySQL |
+| Tools | Git · Docker · Postman |
 
-### 🛠️ Technical Skills
-
-* **Languages**: Java, Python, SQL
-* **Backend**: Spring Boot, Spring Security, JPA/Hibernate
-* **Frontend**: ReactJS, HTML, CSS
-* **Database**: PostgreSQL, MySQL
-* **Tools**: Git, Docker, Postman
-
----
-
-<table>
-<tr>
-  <td width="55%">
-    <img alt="coding" align="right" src="coding-freak.gif" />
-  </td>
-</tr>
-</table>
-
----
-
-### 📫 Contact Me
-
-* 📧 Email: **[letuankhai.hk@gmail.com](mailto:letuankhai.hk@gmail.com)**
-* 📱 Phone: **+84 819 422 974**
-* 🌐 GitHub: [https://github.com/imkhari](https://github.com/imkhari)
-
----
-
-⭐ *Always learning – always improving.*
+Outside of coding, I enjoy reading, listening to music, walking, running, and playing badminton.
